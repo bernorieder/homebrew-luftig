@@ -1,6 +1,6 @@
 cask "luftig" do
-  version "1.0.8"
-  sha256 "d9b98ddc3cd2e44354057497713cea670ff162e2158f337a6593e8ef22267d1c"
+  version "1.0.9"
+  sha256 "ae1bc564fdfb9d1ae6a08d34e1a2d91df6c010a55b828a04abe7fae447f7d968"
 
   url "https://github.com/bernorieder/luftig/releases/download/v#{version}/luftig-#{version}.dmg"
   name "luftig"
